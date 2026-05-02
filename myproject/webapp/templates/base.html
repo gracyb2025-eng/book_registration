@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Base</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      p {
+        display: flex;
+      }
+
+      .nav_bar{
+        justify-content: center;
+        display: flex;
+      }
+
+      .main_nav{
+        background-color: black;
+      }
+
+      .container{
+        padding: 50px;
+        border: solid black;
+        border-radius: 12px;
+      }
+    </style>
+  </head>
+  <body>
+
+  
+    <div class="main_nav">
+    <ul class="nav nav-underline">
+      <li class="nav-item">
+        <a class="nav-link" href="/">Add_book</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{% url 'book_list' %}">Book_list</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{% url 'book_detail' %}">Book_detail</a>
+      </li>
+    </ul>
+    
+    <br />
+    <h2 style="font-weight: bold; text-align: center; color: blue;">
+      THE BOOKS
+    </h2>
+    </div>
+
+    <div class="container">
+
+    {% block content %} {% endblock %}
+
+    </div>
+
+    <footer style="background-color: black; height: 300px">
+      <p style="text-align: left; color: white;">Books store for different books.</p>
+      <p style="text-align: right; color: white;margin-left: 500px;">copyright &copy; Bawuza Grace</p>
+      <br>
+    
+      <div class="nav_bar">
+      <ul class="nav nav-underline">
+      <li class="nav-item">
+        <a class="nav-link" href="/">Add_book</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{% url 'book_list' %}">Book_list</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{% url 'book_detail' %}">Book_detail</a>
+      </li>
+    </ul>
+    </div>
+    </footer>
+  </body>
+</html>
